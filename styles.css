@@ -1,0 +1,34 @@
+.box {
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border: 11px solid burlywood;
+    margin: 11px auto;
+    background-color: lightblue;
+    text-align: center;
+    font-weight: bold;
+}
+p {
+  color: #0e6dc5;
+  text-align: center;
+  text-decoration: underline;
+  line-height: 1.6;
+  background-color: aqua;
+}
+.hero {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVXwjQiPxHtbUgXm-M4YWlIxemtr0IxrTeQ&s');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1000px;
+  height: 1000px;  
+}
+
+.gradiente {
+    font-family: 'Raleway', sans-serif;
+    color: black;
+    margin: 40px auto;
+    padding: 15px;
+    width: 60%;
+    height: 100px;
+    background: linear-gradient(to right, rgb(0, 255, 123), rgb(255, 0, 200));
+}
